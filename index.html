@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YAMA SAKA COFFEE | Roasters & Sanctuary</title>
+    <meta name="description" content="Women-owned coffee brand in Jakarta, Cibubur, and Yogyakarta. A cozy, laptop-friendly space for quality coffee and calm productivity.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        yama: {
+                            red: '#7B2B2B', 
+                            light: '#A64D4D',
+                            cream: '#F9F6F0',
+                            sand: '#E8E1D5',
+                            dark: '#2D2424',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Outfit"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style type="text/tailwindcss">
+        body {
+            background-color: #F9F6F0;
+            color: #2D2424;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=2071&auto=format&fit=crop'); 
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <div class="bg-yama-red text-white text-center py-3 text-xs md:text-sm font-medium px-4">
+        🎉 New Location: Saka Cibubur is now open!
+    </div>
+
+    <nav class="sticky top-0 z-50 bg-yama-cream/95 backdrop-blur-md border-b border-yama-sand shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <div class="text-yama-red text-2xl md:text-3xl font-bold font-display tracking-tight flex items-center gap-2">
+                        <img src="SAKA-B.png" style="width: 75px; height: auto; margin-right: -10px;">YAMA SAKA
+                    </div>
+                </div>
+
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-yama-dark hover:text-yama-red font-medium transition">About</a>
+                    <a href="#locations" class="text-yama-dark hover:text-yama-red font-medium transition">Locations</a>
+                    <a href="#menu" class="text-yama-dark hover:text-yama-red font-medium transition">Menu</a>
+                    <a href="#facilities" class="text-yama-dark hover:text-yama-red font-medium transition">Facilities</a>
+                    <a href="#locations" class="bg-yama-red text-white px-5 py-2 rounded-full font-medium hover:bg-yama-light transition shadow-sm">
+                        Reserve Table
+                    </a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="p-2 text-yama-dark hover:text-yama-red focus:outline-none">
+                        <i id="menu-icon" class="ph ph-list text-3xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-xl">
+            <div class="px-4 pt-4 pb-6 space-y-2">
+                <a href="#about" class="block px-4 py-3 rounded-lg text-lg font-medium text-gray-700 hover:text-yama-red hover:bg-yama-sand/20 border-b border-gray-50">About</a>
+                <a href="#locations" class="block px-4 py-3 rounded-lg text-lg font-medium text-gray-700 hover:text-yama-red hover:bg-yama-sand/20 border-b border-gray-50">Locations</a>
+                <a href="#menu" class="block px-4 py-3 rounded-lg text-lg font-medium text-gray-700 hover:text-yama-red hover:bg-yama-sand/20 border-b border-gray-50">Menu</a>
+                <a href="#facilities" class="block px-4 py-3 rounded-lg text-lg font-medium text-gray-700 hover:text-yama-red hover:bg-yama-sand/20 mb-4">Facilities</a>
+                <a href="#locations" class="block w-full text-center bg-yama-red text-white px-4 py-4 rounded-lg text-lg font-bold hover:bg-yama-light">
+                    Reserve Now
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative h-[85vh] md:h-[90vh] flex items-center justify-center hero-bg text-center px-4">
+        <div class="relative z-10 max-w-3xl mx-auto text-white w-full">
+            <span class="inline-block py-1 px-3 rounded-full bg-white/20 backdrop-blur-sm border border-white/30 text-xs md:text-sm font-medium mb-4 tracking-wide uppercase">
+                Women-Owned Coffee Roasters
+            </span>
+            <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold font-display mb-4 md:mb-6 leading-tight drop-shadow-md">
+                Warmth. Quality.<br>Calm.
+            </h1>
+            <p class="text-base md:text-xl text-gray-100 mb-8 md:mb-10 max-w-2xl mx-auto font-light drop-shadow-sm">
+                Your sanctuary for focus and flavor. Whether you're studying, working remotely, or catching up with friends.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center w-full px-4 sm:px-0">
+                <a href="#locations" class="w-full sm:w-auto justify-center bg-white text-yama-red px-6 py-4 rounded-full font-semibold hover:bg-gray-100 hover:text-yama-red transition-all duration-300 shadow-md inline-flex items-center gap-2 text-lg sm:text-base border-none">
+                    <i class="ph-bold ph-whatsapp-logo text-xl"></i> Reserve via WhatsApp
+                </a>
+                
+                <a href="#menu" class="w-full sm:w-auto justify-center border-2 border-white text-white px-6 py-4 rounded-full font-semibold hover:bg-white hover:text-yama-red transition-all duration-300 inline-flex items-center gap-2 text-lg sm:text-base">
+                    <i class="ph-bold ph-coffee text-xl"></i> View Menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-16 px-4 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
+            <div class="order-1 relative">
+                <div class="hidden md:block absolute -top-4 -left-4 w-full h-full border-2 border-yama-red rounded-2xl z-0"></div>
+                <img src="./SAKA-IMG-1.jpg" alt="Pour over coffee" class="relative z-10 rounded-2xl shadow-xl w-full object-cover h-[300px] md:h-[500px]">
+            </div>
+            
+            <div class="order-2">
+                <h2 class="text-yama-red font-bold uppercase tracking-widest text-sm mb-2">Our Story</h2>
+                <h3 class="text-3xl md:text-4xl font-display font-bold text-yama-dark mb-4">Crafted by Women, <br>Brewed for You.</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed text-sm md:text-base">
+                    Yama Saka Coffee is a women-owned business dedicated to creating inclusive, comfortable spaces across Indonesia. 
+                </p>
+                <p class="text-gray-600 mb-8 leading-relaxed text-sm md:text-base">
+                    Designed for students, professionals, and families alike, our spaces blend modern productivity with cozy warmth.
+                </p>
+                
+                <div class="grid grid-cols-2 gap-3 md:gap-4">
+                    <div class="bg-white p-3 md:p-4 rounded-lg border border-yama-sand shadow-sm text-center">
+                        <i class="ph-duotone ph-laptop text-2xl md:text-3xl text-yama-red mb-2"></i>
+                        <p class="font-semibold text-yama-dark text-sm md:text-base">Laptop Friendly</p>
+                    </div>
+                    <div class="bg-white p-3 md:p-4 rounded-lg border border-yama-sand shadow-sm text-center">
+                        <i class="ph-duotone ph-users-three text-2xl md:text-3xl text-yama-red mb-2"></i>
+                        <p class="font-semibold text-yama-dark text-sm md:text-base">Small Groups</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="bg-yama-sand/30 py-16 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-yama-dark mb-4">Our Menu</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto mb-10 text-sm md:text-base">
+                Select your location to view the specific menu.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-yama-sand hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-yama-red/10 rounded-full flex items-center justify-center mx-auto mb-4 text-yama-red">
+                        <i class="ph-fill ph-coffee-bean text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Jakarta</h3>
+                    <p class="text-sm text-gray-500 mb-6">Kalisari & Cijantung</p>
+                    <a href="https://drive.google.com/file/d/1Onn8Jkhta-djiqA5jmot6fOb_piaEu57/view?usp=drive_link" class="w-full justify-center border-2 border-yama-red text-yama-red px-6 py-3 rounded-full font-semibold hover:bg-yama-red hover:text-white transition-all duration-300 inline-flex items-center gap-2 text-sm">View Jakarta Menu</a>
+                </div>
+
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-yama-sand hover:shadow-md transition relative overflow-hidden ring-2 ring-yama-red/20">
+                    <div class="absolute top-0 right-0 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">NEW</div>
+                    <div class="w-12 h-12 bg-yama-red/10 rounded-full flex items-center justify-center mx-auto mb-4 text-yama-red">
+                        <i class="ph-fill ph-coffee-bean text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Cibubur</h3>
+                    <p class="text-sm text-gray-500 mb-6">New Location</p>
+                    <a href="https://drive.google.com/file/d/1Ni25Sns3jGPoEN2pPXeu0bZ9hi6dYaQh/view?usp=sharing" class="w-full justify-center border-2 border-yama-red text-yama-red px-6 py-3 rounded-full font-semibold hover:bg-yama-red hover:text-white transition-all duration-300 inline-flex items-center gap-2 text-sm">View Cibubur Menu</a>
+                </div>
+
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-yama-sand hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-yama-red/10 rounded-full flex items-center justify-center mx-auto mb-4 text-yama-red">
+                        <i class="ph-fill ph-coffee-bean text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Yogyakarta</h3>
+                    <p class="text-sm text-gray-500 mb-6">Special Region</p>
+                    <a href="https://drive.google.com/file/d/1N7rq4dCAkrabxdSd2ZP7e7uBigXNKARe/view" class="w-full justify-center border-2 border-yama-red text-yama-red px-6 py-3 rounded-full font-semibold hover:bg-yama-red hover:text-white transition-all duration-300 inline-flex items-center gap-2 text-sm">View Yogya Menu</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="locations" class="py-16 px-4 max-w-7xl mx-auto">
+        <div class="text-center mb-10 md:mb-16">
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-yama-dark mb-4">Find Us</h2>
+            <p class="text-gray-600 text-sm md:text-base">Reserve a table or order for delivery.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg flex flex-col h-full border border-gray-100">
+                <img src="./SAKA-IMG-3.jpg" class="h-56 md:h-48 w-full object-cover" alt="Jakarta Location">
+                <div class="p-6 flex-1 flex flex-col">
+                    <h3 class="text-2xl font-bold text-yama-dark mb-1">Jakarta</h3>
+                    <p class="text-gray-500 text-sm mb-4">Kalisari / Cijantung Area</p>
+
+                    <div class="mt-auto space-y-3">
+                        <a href="https://wa.me/6285121102047" target="_blank" class="w-full justify-center bg-yama-red text-white px-6 py-3 rounded-full font-semibold hover:bg-yama-light transition-all duration-300 shadow-md inline-flex items-center gap-2">
+                            <i class="ph-bold ph-whatsapp-logo"></i> Reserve (WA)
+                        </a>
+                        <a href="#" class="w-full justify-center border-2 border-gray-300 text-gray-700 px-6 py-3 rounded-full font-semibold hover:border-yama-dark hover:bg-gray-50 hover:text-yama-dark transition-all duration-300 inline-flex items-center gap-2">
+                            <i class="ph-bold ph-moped"></i> Order GoFood
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg flex flex-col h-full border border-gray-100 ring-2 ring-yama-red/20 order-first lg:order-none mb-4 lg:mb-0">
+                <div class="bg-yama-red text-white text-center py-2 text-xs font-bold uppercase tracking-wide">New Opening</div>
+                <img src="./SAKA-IMG-4.jpg" class="h-56 md:h-48 w-full object-cover" alt="Cibubur Location">
+                <div class="p-6 flex-1 flex flex-col">
+                    <h3 class="text-2xl font-bold text-yama-dark mb-1">Cibubur</h3>
+                    <p class="text-gray-500 text-sm mb-4">The New Sanctuary</p>
+
+                    <div class="mt-auto space-y-3">
+                        <a href="https://wa.me/6285121102047" target="_blank" class="w-full justify-center bg-yama-red text-white px-6 py-3 rounded-full font-semibold hover:bg-yama-light transition-all duration-300 shadow-md inline-flex items-center gap-2">
+                            <i class="ph-bold ph-whatsapp-logo"></i> Reserve (WA)
+                        </a>
+                        <div class="text-center text-xs text-gray-400 pt-2">Delivery coming soon</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg flex flex-col h-full border border-gray-100">
+                <img src="./SAKA-IMG-2.jpg" class="h-56 md:h-48 w-full object-cover" alt="Yogyakarta Location">
+                <div class="p-6 flex-1 flex flex-col">
+                    <h3 class="text-2xl font-bold text-yama-dark mb-1">Yogyakarta</h3>
+                    <p class="text-gray-500 text-sm mb-4">Student & Traveler Hub</p>
+
+                    <div class="mt-auto space-y-3">
+                        <a href="https://wa.me/6285891534419" target="_blank" class="w-full justify-center bg-yama-red text-white px-6 py-3 rounded-full font-semibold hover:bg-yama-light transition-all duration-300 shadow-md inline-flex items-center gap-2">
+                            <i class="ph-bold ph-whatsapp-logo"></i> Reserve (WA)
+                        </a>
+                        <a href="#" class="w-full justify-center border-2 border-gray-300 text-gray-700 px-6 py-3 rounded-full font-semibold hover:border-yama-dark hover:bg-gray-50 hover:text-yama-dark transition-all duration-300 inline-flex items-center gap-2">
+                            <i class="ph-bold ph-moped"></i> Order GoFood
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="facilities" class="bg-yama-dark text-yama-cream py-16 px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-display font-bold mb-10 text-center">Comfort & Accessibility</h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 text-center">
+                <div class="p-4 bg-white/5 rounded-xl border border-white/10">
+                    <i class="ph-fill ph-wheelchair text-3xl mb-3 text-yama-sand"></i>
+                    <h4 class="font-semibold text-sm md:text-base">Wheelchair Access</h4>
+                </div>
+                <div class="p-4 bg-white/5 rounded-xl border border-white/10">
+                    <i class="ph-fill ph-baby-carriage text-3xl mb-3 text-yama-sand"></i>
+                    <h4 class="font-semibold text-sm md:text-base">Family Friendly</h4>
+                </div>
+                <div class="p-4 bg-white/5 rounded-xl border border-white/10">
+                    <i class="ph-fill ph-toilet text-3xl mb-3 text-yama-sand"></i>
+                    <h4 class="font-semibold text-sm md:text-base">Inclusive Toilets</h4>
+                </div>
+                <div class="p-4 bg-white/5 rounded-xl border border-white/10">
+                    <i class="ph-fill ph-wifi-high text-3xl mb-3 text-yama-sand"></i>
+                    <h4 class="font-semibold text-sm md:text-base">Fast Wi-Fi</h4>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center border-t border-white/10 pt-8">
+                <p class="text-sm uppercase tracking-widest text-gray-400 mb-4">We Accept</p>
+                <div class="flex justify-center gap-6 text-2xl text-yama-sand flex-wrap">
+                    <div class="flex items-center gap-2"><i class="ph-fill ph-credit-card"></i> <span class="text-base">Debit/Credit</span></div>
+                    <div class="flex items-center gap-2"><i class="ph-fill ph-qr-code"></i> <span class="text-base">QRIS</span></div>
+                    <div class="flex items-center gap-2"><i class="ph-fill ph-device-mobile"></i> <span class="text-base">NFC/Mobile</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-yama-red text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <h2 class="text-2xl font-bold font-display mb-2 flex items-center gap-2 justify-center md:justify-start">
+                    <img src="./SAKA-W.png" style="width: 50px; height: auto; margin-top: -5px;"> YAMA SAKA
+                </h2>
+                <p class="text-yama-sand/80 text-sm">Coffee Roasters • Jakarta • Cibubur • Yogyakarta</p>
+            </div>
+            
+            <div class="flex gap-6">
+                <a href="https://www.instagram.com/sakacoffeeroasters?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white hover:text-yama-red transition">
+                    <i class="ph-fill ph-instagram-logo text-xl"></i>
+                </a>
+                <a href="https://www.tiktok.com/@yamasakacoffeeroaster?is_from_webapp=1&sender_device=pc" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white hover:text-yama-red transition">
+                    <i class="ph-fill ph-tiktok-logo text-xl"></i>
+                </a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-white/20 text-center text-xs text-yama-sand/60">
+            &copy; 2026 Yama Saka Coffee Roasters. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const icon = document.getElementById('menu-icon');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            if (menu.classList.contains('hidden')) {
+                icon.classList.remove('ph-x');
+                icon.classList.add('ph-list');
+            } else {
+                icon.classList.remove('ph-list');
+                icon.classList.add('ph-x');
+            }
+        });
+
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                icon.classList.remove('ph-x');
+                icon.classList.add('ph-list');
+            });
+        });
+    </script>
+</body>
+</html>
